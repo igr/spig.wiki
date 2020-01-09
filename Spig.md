@@ -1,0 +1,1 @@
+Spig is powerful static website generator _framework_.
