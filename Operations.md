@@ -1,0 +1,1 @@
+SPIG operations are simple javascript functions that are executed on set of files (defined by a Spig).
